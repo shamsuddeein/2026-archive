@@ -12,7 +12,8 @@ tags: newyearchallenge, devchallenge, buildinpublic, nigeria
 **Public repository:** https://github.com/shamsuddeein/2026-archive
 
 ![2026 Archive home](https://2026-archive-delta.vercel.app/screenshots/home.jpg)  
-![Interactive timeline](https://2026-archive-delta.vercel.app/screenshots/timeline.jpg)
+![Interactive timeline](https://2026-archive-delta.vercel.app/screenshots/timeline.jpg)  
+![The year in numbers](https://2026-archive-delta.vercel.app/screenshots/stats-desktop.jpg)
 
 ## Why I built this
 
