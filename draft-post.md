@@ -13,7 +13,9 @@ tags: newyearchallenge, devchallenge, buildinpublic, nigeria
 
 ![2026 Archive home](https://2026-archive-delta.vercel.app/screenshots/home.jpg)  
 ![Interactive timeline](https://2026-archive-delta.vercel.app/screenshots/timeline.jpg)  
-![The year in numbers](https://2026-archive-delta.vercel.app/screenshots/stats-desktop.jpg)
+![The year in numbers](https://2026-archive-delta.vercel.app/screenshots/stats-desktop.jpg)  
+![RecruitmentAlert live homepage](https://2026-archive-delta.vercel.app/screenshots/projects/recruitmentalert.jpg)  
+![NasFon live homepage](https://2026-archive-delta.vercel.app/screenshots/projects/nasfon.jpg)
 
 ## Why I built this
 
