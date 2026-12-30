@@ -59,7 +59,7 @@ On 30 December, keyword alerts went live. A job seeker can tap a topic such as C
 
 ## How I built the archive
 
-The archive is a fast static site with semantic HTML, responsive CSS and vanilla JavaScript — no framework, no build step. It opens on a cinematic black hero, counts the verified numbers up as you scroll, pins the live RecruitmentAlert screenshot beside five product chapters, draws the timeline rail as you read, and closes on the honest ₦0. Timeline data lives in one structured file, filters and search run instantly, and every animation respects reduced-motion settings.
+The archive is a fast static site with semantic HTML, responsive CSS and vanilla JavaScript. No framework, no build step. It opens like a product page: one clear headline, then the live RecruitmentAlert screenshot as proof. The verified numbers count up as you scroll, the product screenshot stays pinned beside five chapters, the timeline rail draws itself as you read, and the honest ₦0 sits where nobody can miss it. Timeline data lives in one structured file, filters and search run instantly, and every animation respects reduced-motion settings.
 
 One lesson from building it: **show proof, beautifully.** A gallery of real screenshots and real numbers, presented like a premium product, earns more trust than any claim. Proof deserves presentation.
 
